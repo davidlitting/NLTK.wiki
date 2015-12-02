@@ -1,0 +1,18 @@
+Welcome to the NLTK wiki!
+
+DaveL's Python nltk course notes
+
+Used Github to create and logon and then resbaz cloud as a workspace – using python 2 language (there is also a python 3)
+
+My container there called DavidL
+
+Dunder – double underscore __
+
+Escape goes into command mode then
+A line above
+B line below
+X delete line
+M mark down mode
+Y back to code
+
+Shell terminal mode
